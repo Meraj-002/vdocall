@@ -63,7 +63,7 @@ export default function Footer() {
                   <Heart size={20} className="fill-white text-white" />
                 </div>
                 <h3 className="font-serif text-[28px] font-bold text-white">
-                  Love Marriage
+                  Video Call
                 </h3>
               </div>
 
